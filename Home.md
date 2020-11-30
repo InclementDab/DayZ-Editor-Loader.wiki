@@ -1,0 +1,1 @@
+![Day Editor Loader](https://i.imgur.com/MqS5THz.png)
