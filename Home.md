@@ -2,6 +2,8 @@
 
 This is a loader mod for edits created in the DayZ Editor
 
+Steam Link to Mod [Dayz Editor Loader](https://steamcommunity.com/sharedfiles/filedetails/?id=2276010135)
+
 Instructions:
 1) Load the mod on your server, this will generated a folder called "EditorFiles" in your Server Profile directory
 2) Drag your .dze files into this folder (you can find these in your profiles/Editor folder of your client when saving files)
