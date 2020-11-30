@@ -7,10 +7,18 @@ Instructions:
 2) Drag your .dze files into this folder (you can find these in your profiles/Editor folder of your client when saving files)
 3) Run server!
 
-Spawning Loot: Add this line of code to the end if your init.c main function to Export Loot to your storage_1 folder
-EditorLoaderModule.ExportLootData = true;
+Spawning Loot:
 
-Important Note: Object deletion is a VOLATILE FEATURE - map changes, object changes, and game changes CAN break this tool. Prepare to keep your builds up to date with the latest version of DayZ
+Open your init.c with notepad ++ go down the page to right below `//INIT ECONOMY` section `(see example)`
+![editor loader initc](https://i.imgur.com/udiAdTY.png)
+
+Now that you have added that and saved the file, restart your server.
+
+Go to `(storage_1)` inside the same mission folder, then `(export)` copy the mapgrouppos.xml it generates there .. replace it in your mission folder .. comment out //EditorLoaderModule.ExportLootData = true;
+
+Save file .. restart server .. and loot will start spawning in the buildings you added.
+
+`Important Note:` Object deletion is a VOLATILE FEATURE - map changes, object changes, and game changes CAN break this tool. Prepare to keep your builds up to date with the latest version of DayZ
 
 We are grateful to hear any feedback and suggestions from anyone, the best place to give it to us would be our [Discord](https://discord.gg/z65nVkU), please also join if you have any questions too!
 
