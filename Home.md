@@ -24,4 +24,6 @@ Save the file then restart your server. Loot will start spawning in any building
 
 We are grateful to hear any feedback and suggestions from anyone, the best place to give it to us would be our [Discord](https://discord.gg/z65nVkU), please also join if you have any questions too!
 
+If you need more information on the Editor itself - [Dayz Editor Wiki can be found here.](https://github.com/InclementDab/DayZ-Editor/wiki)
+
 (c) DayZ Editor Loader 2021
