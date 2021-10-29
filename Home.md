@@ -1,4 +1,4 @@
-![Day Editor Loader]()
+![Day Editor Loader](https://cdn.discordapp.com/attachments/863178638216134676/903747150020747294/LoaderSpashPage.jpg)
 
 This is a loader mod for edits created in the DayZ Editor
 
