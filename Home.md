@@ -1,4 +1,4 @@
-![Day Editor Loader](https://i.imgur.com/MqS5THz.png)
+![Day Editor Loader]()
 
 This is a loader mod for edits created in the DayZ Editor
 
@@ -12,7 +12,7 @@ Instructions:
 Spawning Loot:
 
 Open your init.c with notepad ++ go down the page to right below `//INIT ECONOMY` section `(see example)`
-![editor loader initc](https://i.imgur.com/udiAdTY.png)
+![editor loader initc](https://cdn.discordapp.com/attachments/863178638216134676/886335897119911956/unknown.png)
 
 Now that you have added that and saved the file, restart your server.
 
